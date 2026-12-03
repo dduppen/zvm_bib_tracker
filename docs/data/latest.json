@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T07:02:58+00:00",
+  "fetched_at": "2026-12-03T07:15:08+00:00",
   "book": {
     "title": "Zorgen voor morgen : word en blijf architect van je latere leven",
     "author": "Daan Duppen",
@@ -10,7 +10,7 @@
   },
   "network": {
     "total_copies": 116,
-    "available_copies": 107,
+    "available_copies": 106,
     "processing_copies": 1,
     "ordered_copies": 1,
     "branch_count": 115
@@ -2833,7 +2833,7 @@
           "shelfmark": "DUPP",
           "location_in_branch": "Informatieve boeken",
           "received_date": "2023-12-21",
-          "return_date": "2026-12-05"
+          "return_date": "2026-12-30"
         }
       ]
     },
@@ -2852,8 +2852,8 @@
         "city": "LEUVEN"
       },
       "total_copies": 1,
-      "available_copies": 1,
-      "on_loan_copies": 0,
+      "available_copies": 0,
+      "on_loan_copies": 1,
       "reserved_copies": 0,
       "processing_copies": 0,
       "ordered_copies": 0,
@@ -2861,15 +2861,15 @@
         {
           "item_id": "29495027",
           "wiseid": "4720005",
-          "available": true,
-          "state": "available",
-          "status_code": "none",
-          "status_label": "Aanwezig",
+          "available": false,
+          "state": "loaned",
+          "status_code": "loanedout",
+          "status_label": "Uitgeleend",
           "count": 1,
           "shelfmark": "DUPP",
           "location_in_branch": "Informatieve boeken",
           "received_date": "2024-02-15",
-          "return_date": null
+          "return_date": "2026-12-30"
         }
       ]
     },
