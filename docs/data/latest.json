@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T05:49:00+00:00",
+  "fetched_at": "2026-12-07T05:58:57+00:00",
   "book": {
     "title": "Zorgen voor morgen : word en blijf architect van je latere leven",
     "author": "Daan Duppen",
@@ -2864,7 +2864,7 @@
           "available": true,
           "state": "available",
           "status_code": "none",
-          "status_label": "Net binnen",
+          "status_label": "Aanwezig",
           "count": 1,
           "shelfmark": "DUPP",
           "location_in_branch": "Informatieve boeken",
