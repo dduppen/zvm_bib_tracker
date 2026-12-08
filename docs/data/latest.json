@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T05:58:57+00:00",
+  "fetched_at": "2026-12-08T05:51:46+00:00",
   "book": {
     "title": "Zorgen voor morgen : word en blijf architect van je latere leven",
     "author": "Daan Duppen",
@@ -10,8 +10,8 @@
   },
   "network": {
     "total_copies": 116,
-    "available_copies": 108,
-    "processing_copies": 1,
+    "available_copies": 107,
+    "processing_copies": 2,
     "ordered_copies": 1,
     "branch_count": 115
   },
@@ -643,19 +643,19 @@
         "city": "HERENTALS"
       },
       "total_copies": 1,
-      "available_copies": 1,
+      "available_copies": 0,
       "on_loan_copies": 0,
       "reserved_copies": 0,
-      "processing_copies": 0,
+      "processing_copies": 1,
       "ordered_copies": 0,
       "items": [
         {
           "item_id": "29308569",
           "wiseid": "4720005",
-          "available": true,
-          "state": "available",
-          "status_code": "none",
-          "status_label": "Aanwezig",
+          "available": false,
+          "state": "processing",
+          "status_code": "notavailable",
+          "status_label": "Niet beschikbaar",
           "count": 1,
           "shelfmark": "324",
           "location_in_branch": "1ste verdieping non-fictionafdeling",
